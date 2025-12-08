@@ -1,0 +1,13 @@
+id: cvt_temp_public_id
+version: 1
+display_name: LowerCase Converter
+description: >-
+  GTM Server variable that converts input text to lowercase for consistent data formatting.
+author:
+  name: Stefano Ghisoni
+  url: https://stefanoghisoni.it
+  email: info@stefanoghisoni.it
+container_contexts:
+  - SERVER
+license: Copyright 2025 Stefano Ghisoni. All rights reserved.
+  Use only with explicit permission.
