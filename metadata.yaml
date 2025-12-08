@@ -7,7 +7,16 @@ author:
   name: Stefano Ghisoni
   url: https://stefanoghisoni.it
   email: info@stefanoghisoni.it
+homepage: "https://stefanoghisoni.it"
+documentation: "https://stefanoghisoni.it/lowercase-converter-docs"
 container_contexts:
   - SERVER
 license: Copyright 2025 Stefano Ghisoni. All rights reserved.
   Use only with explicit permission.
+versions:
+  - sha: 5f02a788b90ae804f86b04aa24af8937e567874c
+    changeNotes: |2
+      Fix bug with string normalization.
+      Improved error handling.
+  - sha: 4a01b788b90ae804f86b04aa24af8937e56712345
+    changeNotes: Initial release.
