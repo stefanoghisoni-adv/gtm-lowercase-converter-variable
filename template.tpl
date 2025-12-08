@@ -49,10 +49,8 @@ ___TEMPLATE_PARAMETERS___
 
 ___SANDBOXED_JS_FOR_SERVER___
 
-// Prendo il valore di input dalla proprietà data.input_value
 var input = data.input_value || '';
 
-// Converto in minuscolo
 return input.toLowerCase();
 
 
