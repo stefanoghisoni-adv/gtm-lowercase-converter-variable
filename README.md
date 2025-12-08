@@ -54,8 +54,7 @@ info@stefanoghisoni.it
 
 © 2025 Stefano Ghisoni. All rights reserved.
 
-This project is licensed under the MIT License (see LICENSE file).  
-Use, modification, and redistribution are permitted under the terms of this license.
+Use, modification, and redistribution are permitted only with explicit permission from the author.
 
 Google Tag Manager is a registered trademark of Google LLC.
 
