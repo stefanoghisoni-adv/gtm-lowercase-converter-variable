@@ -11,7 +11,8 @@ homepage: "https://stefanoghisoni.it"
 documentation: "https://stefanoghisoni.it/gtm-lowercase-converter-variable/docs"
 container_contexts:
   - SERVER
-license: Copyright 2025 Stefano Ghisoni. All rights reserved.
+license: |-
+  Copyright 2025 Stefano Ghisoni. All rights reserved.
   Use only with explicit permission.
 versions:
   - sha: 5f02a788b90ae804f86b04aa24af8937e567874c
