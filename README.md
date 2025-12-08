@@ -44,11 +44,13 @@ The template exposes a single input field:
 
 - **Input value** (string): the text you want to convert to lowercase.
 
-# Authors
+# 👤 Authors
 
 Stefano Ghisoni  
 https://stefanoghisoni.it  
 info@stefanoghisoni.it
+
+# 📜 License & Terms
 
 © 2025 Stefano Ghisoni. All rights reserved.
 
