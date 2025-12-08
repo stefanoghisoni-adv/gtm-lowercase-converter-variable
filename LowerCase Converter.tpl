@@ -1,4 +1,4 @@
-﻿___TERMS_OF_SERVICE___
+___TERMS_OF_SERVICE___
 
 By creating or modifying this file you agree to Google Tag Manager's Community
 Template Gallery Developer Terms of Service available at
@@ -13,13 +13,21 @@ ___INFO___
   "id": "cvt_temp_public_id",
   "version": 1,
   "securityGroups": [],
-  "displayName": "LowerCase converter",
+  "displayName": "LowerCase Converter",
   "description": "Takes input text and returns the lowercase version, ensuring consistent formatting for data processing in server-side GTM environments. Simple and efficient.",
+
+  "metadata": {
+    "author": {
+      "name": "stefano-ghisoni",
+      "url": "https://stefanoghisoni.it",
+      "email": "info@stefanoghisoni.it"
+    }
+  },
+
   "containerContexts": [
     "SERVER"
   ]
 }
-
 
 ___TEMPLATE_PARAMETERS___
 
@@ -54,6 +62,4 @@ scenarios: []
 
 ___NOTES___
 
-Created on 01/12/2025, 00:01:04
-
-
+Created on 07/12/2025, 22:37:16
